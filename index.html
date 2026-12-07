@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sinead &amp; Leander Wedding</title>
+<meta name="claude:search" content="A wedding invitation website for a Christian church wedding. Guests tap a wax seal to open a gatefold cover showing a hand-drawn stone church sketch, soft piano-harp music begins, and an arched card with a burgundy calla lily reveals the Nuptial Mass and evening celebration, with a countdown, event details, map and calendar links, and the two families. Elegant sage green, gold and burgundy with script lettering and falling petals.">
+<meta name="description" content="Sinead Ignatius and Leander D’Mello invite you to their wedding on Thursday, 7 January 2027 at St. Xavier’s Church, Camp, Pune.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sinead-leander.vercel.app/">
+<meta property="og:title" content="Sinead &amp; Leander · 7 January 2027">
+<meta property="og:description" content="You are invited to the wedding of Sinead Ignatius and Leander D’Mello at St. Xavier’s Church, Camp, Pune.">
+<meta property="og:image" content="https://sinead-leander.vercel.app/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#80924b">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="locked">
+<script>document.documentElement.classList.add('js')</script>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="gate" role="dialog" aria-label="Wedding invitation cover">
+  <div class="door l"><div class="pic"><img src="assets/img/church.webp" alt=""></div></div>
+  <div class="door r"><div class="pic"><img src="assets/img/church.webp" alt=""></div></div>
+  <div class="shade"></div>
+  <div class="front">
+    <p class="kick in" style="--d:0">You are invited to the wedding of</p>
+    <p class="nm in" style="--d:1">Sinead &amp; Leander</p>
+    <p class="dt in" style="--d:2">Thursday, 7 January 2027 · Pune</p>
+    <button class="seal in" style="--d:3" id="open" aria-label="Open the invitation"><span class="lg"><img src="assets/img/logo.png" alt=""><i class="glint"></i></span></button>
+    <p class="tap in" style="--d:4">Tap the seal to open</p>
+  </div>
+</div>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a class="mono" href="#invitation" aria-label="Home"><img src="assets/img/logo.png" alt="SL monogram"></a>
+  <ul>
+    <li><a href="#invitation">Invitation</a></li>
+    <li><a href="#countdown">Countdown</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#families">Families</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="invitation">
+  <div class="cardwrap">
+    <img class="lily rise" style="--i:0" src="assets/img/lily.webp" alt="">
+    <article class="card">
+      <img class="monogram rise" style="--i:1" src="assets/img/logo.png" alt="SL monogram">
+      <p class="verse rise" style="--i:2">We Love Because He First Loved Us.</p>
+      <p class="ref rise" style="--i:2">1 John 4:19</p>
+      <svg class="orn rise" style="--i:3" viewBox="0 0 200 14" aria-hidden="true"><path d="M0 7H88M112 7H200" stroke="var(--sage)" stroke-width="1.5"/><path d="M100 0l3 7-3 7-3-7z M90 7l10-2 10 2-10 2z" fill="var(--sage)"/></svg>
+      <p class="inv rise" style="--i:4" id="inv"></p>
+      <p class="script names rise" style="--i:5" id="n1"></p>
+      <p class="with rise" style="--i:5">with</p>
+      <p class="script names rise" style="--i:6" id="n2"></p>
+      <p class="parents rise" style="--i:6" id="par"></p>
+      <p class="inv rise" style="--i:7">The Nuptial Mass, by the grace of God, will be solemnized at</p>
+      <p class="church rise" style="--i:7">St. Xavier’s Church</p>
+      <p class="city rise" style="--i:7">Camp, Pune</p>
+      <div class="when rise" style="--i:8">
+        <span class="side">THURSDAY</span>
+        <span class="mid">JANUARY<b>07</b>2027</span>
+        <span class="side">2:30 PM</span>
+      </div>
+      <p class="eve rise" style="--i:9">Followed by an evening of celebration<br>6:30 PM | Turf Club House (RWITC)</p>
+      <svg class="orn rise" style="--i:9" viewBox="0 0 200 14" aria-hidden="true"><path d="M0 7H88M112 7H200" stroke="var(--sage)" stroke-width="1.5"/><path d="M100 0l3 7-3 7-3-7z M90 7l10-2 10 2-10 2z" fill="var(--sage)"/></svg>
+    </article>
+  </div>
+  <div class="switch rise" style="--i:10" aria-label="Invitation from">
+    <a href="#bride" id="sw-bride">From the Ignatius family</a>
+    <a href="#groom" id="sw-groom">From the D’Mello family</a>
+  </div>
+</header>
+
+<section class="cd band" id="countdown">
+  <div class="wrap reveal">
+    <h2 id="cdh">Counting down to our big day</h2>
+    <p class="sub">Thursday, 7 January 2027 at 2:30 PM</p>
+    <div class="cells" id="cells">
+      <div><b id="cd-d">0</b><small>Days</small></div>
+      <div><b id="cd-h">0</b><small>Hours</small></div>
+      <div><b id="cd-m">0</b><small>Minutes</small></div>
+      <div><b id="cd-s">0</b><small>Seconds</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="events">
+  <div class="wrap">
+    <h2 class="reveal">The celebrations</h2>
+    <p class="lead reveal">We would be blessed to have you with us for the Holy Mass and the evening that follows.</p>
+    <div class="events">
+      <article class="ev reveal">
+        <img class="porch" src="assets/img/church-door.webp" alt="Sketch of the church doorway">
+        <p class="k">The Nuptial Mass</p>
+        <p class="tm">2:30 PM</p>
+        <p>Thursday, 7 January 2027</p>
+        <p class="place">St. Xavier’s Church</p>
+        <p>Camp, Pune</p>
+        <div class="btns">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=St.+Xavier%27s+Church+Camp+Pune">View on map</a>
+          <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nuptial+Mass+%E2%80%93+Sinead+%26+Leander&amp;dates=20270107T090000Z/20270107T110000Z&amp;location=St.+Xavier%27s+Church,+Camp,+Pune">Add to calendar</a>
+        </div>
+      </article>
+      <article class="ev reveal">
+        <svg class="ic" viewBox="0 0 56 56" aria-hidden="true"><path d="M17 8h10l-1 14a4 4 0 0 1-8 0zM29 8h10l-1 14a4 4 0 0 1-8 0z" fill="none" stroke="var(--sage)" stroke-width="2"/><path d="M22 26v18M34 26v18M17 46h10M29 46h10" stroke="var(--sage)" stroke-width="2"/><path d="M27 6l2-4M30 8l4-3" stroke="var(--gold)" stroke-width="2"/></svg>
+        <p class="k">An evening of celebration</p>
+        <p class="tm">6:30 PM</p>
+        <p>Thursday, 7 January 2027</p>
+        <p class="place">Turf Club House</p>
+        <p>Royal Western India Turf Club (RWITC), Pune</p>
+        <div class="btns">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Turf+Club+House+RWITC+Pune">View on map</a>
+          <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding+Celebration+%E2%80%93+Sinead+%26+Leander&amp;dates=20270107T130000Z/20270107T170000Z&amp;location=Turf+Club+House+(RWITC),+Pune">Add to calendar</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band fam" id="families">
+  <div class="wrap">
+    <h2 class="reveal">Two families, one blessing</h2>
+    <p class="lead reveal">With hearts full of gratitude to God, our families invite you to share in this joy.</p>
+    <div class="fams">
+      <div class="reveal">
+        <p class="script">Sinead Ignatius</p>
+        <p>Beloved daughter of<br>Lorna Ignatius &amp; Rohan Ignatius</p>
+      </div>
+      <div class="amp reveal" aria-hidden="true">&amp;</div>
+      <div class="reveal">
+        <p class="script">Leander D’Mello</p>
+        <p>Beloved son of<br>Grace D’Mello &amp; Michael D’Mello</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <img src="assets/img/logo.png" alt="" style="height:110px;width:auto;display:block;margin:0 auto 6px;filter:brightness(1.25)">
+  <p class="script">Sinead &amp; Leander</p>
+  <p>Thursday, 7 January 2027 · St. Xavier’s Church, Camp, Pune</p>
+  <p>“We love because He first loved us.” 1 John 4:19</p>
+  <p class="small">With love and prayers, the Ignatius and D’Mello families</p>
+</footer>
+
+<div class="music" id="music">
+  <button class="mbtn" id="mbtn" aria-label="Play music" aria-pressed="false">
+    <svg class="note" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="17" cy="16" r="3" fill="currentColor"/></svg>
+    <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+</div>
+<audio id="own" loop></audio>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
